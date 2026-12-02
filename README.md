@@ -22,17 +22,11 @@ Este projeto está sendo desenvolvido com finalidade de estudo, como parte do me
 - API REST
 - HTTP e JSON
 
-## Requisitos de infraestrutura
-
-- Execução do serviço em container.
-- Banco de dados H2.
-- Sem necessidade de autenticação e autorização nesta etapa.
-
 ## Requisitos e escopo
 
-A imagem abaixo apresenta os requisitos funcionais e não funcionais definidos para o projeto.
-
-![Requisitos do projeto](docs/imagens/requisitos.webp)
+- O serviço deverá ser executado em um container.
+- O banco de dados utilizado será o H2.
+- Não haverá necessidade de implementar autenticação e autorização nesta etapa.
 
 ## Status
 
