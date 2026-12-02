@@ -1,4 +1,4 @@
-# Microserviço de Animais Resgatados
+# Microsserviço de Animais Resgatados
 
 API REST para gerenciamento de animais resgatados por um abrigo, permitindo o cadastro e a consulta de animais, além do acompanhamento de seus processos de adoção.
 
