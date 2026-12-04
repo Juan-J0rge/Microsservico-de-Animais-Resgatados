@@ -26,6 +26,9 @@ public class Animal {
     private String raca;
 
     @Column(nullable = false)
+    private String cachorroOuGato;
+
+    @Column(nullable = false)
     private Date dataEntrada;
 
     @Column
@@ -113,5 +116,13 @@ public class Animal {
 
     public void setPorte(String porte) {
         this.porte = porte;
+    }
+
+    public String getCachorroOuGato() {
+        return cachorroOuGato;
+    }
+
+    public void setCachorroOuGato(String cachorroOuGato) {
+        this.cachorroOuGato = cachorroOuGato;
     }
 }

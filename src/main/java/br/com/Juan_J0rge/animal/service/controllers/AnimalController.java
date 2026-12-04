@@ -36,4 +36,11 @@ public class AnimalController {
     private List<Animal> findAdopted() {
         return  repository.findAdopted();
     }
+
+    @GetMapping("/all-dogs")
+    private List<Animal> findAllDogs() {return  repository.findAllDogs();}
+
+    @GetMapping("/all-cats")
+    private List<Animal> findAllCats() {return  repository.findAllCats();}
+
 }

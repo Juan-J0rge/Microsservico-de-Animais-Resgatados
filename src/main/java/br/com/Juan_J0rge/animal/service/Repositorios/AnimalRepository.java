@@ -12,5 +12,11 @@ public interface AnimalRepository extends JpaRepository<Animal, Integer>{
 
     @Query("SELECT a FROM Animal a WHERE a.dataAdocao IS NOT NULL ORDER BY a.dataEntrada")
     List<Animal> findAdopted();
+
+    @Query("SELECT a FROM Animal a WHERE LOWER(a.cachorroOuGato) = 'cachorro'")
+    List<Animal> findAllDogs();
+
+    @Query("SELECT a FROM Animal a WHERE LOWER(a.cachorroOuGato) = 'gato'")
+    List<Animal> findAllCats();
 }
 
